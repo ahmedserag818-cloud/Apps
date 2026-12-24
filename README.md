@@ -9,7 +9,7 @@
 | نوت | 1.3.0 | [Note-1.3.0.apk](https://github.com/ahmedserag818-cloud/Note/releases/latest) |
 | شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Chatting/releases/latest) |
 | شطرنج | 1.0.4 | [Chess-1.0.4.apk](https://github.com/ahmedserag818-cloud/chess/releases/latest) |
-| x-o | 2.0 | [x-o-2.0.apk](https://github.com/ahmedserag818-cloud/x-o/releases/latest) |
+| x-o | 2.0 | [x-o-2.0.2.apk](https://github.com/ahmedserag818-cloud/x-o/releases/latest) |
 | Quick | 1.13 | [Quick-1.13-build19.apk](https://github.com/ahmedserag818-cloud/Quick/releases/latest) |
 | AI Maker | 49 (debug) | [aimaker-debug-v49.apk](https://github.com/ahmedserag818-cloud/AI-Maker/releases/latest) |
 | SuperCam | debug | [SuperCam-debug.apk](https://github.com/ahmedserag818-cloud/SuperCam/releases/latest) |
