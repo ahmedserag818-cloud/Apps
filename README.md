@@ -4,7 +4,7 @@
 
 | التطبيق | النسخة | الـAPK |
 | --- | --- | --- |
-| كنترول (الصفين الأول والثاني الإعدادي) | 1.4.91 | [Control-1.4.91.apk](https://github.com/ahmedserag818-cloud/control-app/releases/latest) |
+| كنترول (الصفين الأول والثاني الإعدادي) | 1.4.92 | [Control-1.4.92.apk](https://github.com/ahmedserag818-cloud/control-app/releases/latest) |
 | أعمال سنة / النتائج | 1.31.9 | [Results-1.31.9.apk](https://github.com/ahmedserag818-cloud/serag-results-v2/releases/latest) |
 | نوت | 1.3.0 | [Note-1.3.0.apk](https://github.com/ahmedserag818-cloud/Note/releases/latest) |
 | شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Chatting/releases/latest) |
