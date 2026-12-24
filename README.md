@@ -13,6 +13,7 @@
 | Quick | 1.13 | [Quick-1.13-build19.apk](https://github.com/ahmedserag818-cloud/Quick/releases/latest) |
 | AI Maker | 49 (debug) | [aimaker-debug-v49.apk](https://github.com/ahmedserag818-cloud/AI-Maker/releases/latest) |
 | SuperCam | debug | [SuperCam-debug.apk](https://github.com/ahmedserag818-cloud/SuperCam/releases/latest) |
+| حرب يوسف وياسين | 1.0.1 | [youssef-war-1.0.1.apk](https://github.com/ahmedserag818-cloud/Apps/releases/latest) |
 
 ## الكود والمفاتيح
 
