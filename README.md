@@ -4,16 +4,18 @@
 
 | التطبيق | النسخة | الـAPK |
 | --- | --- | --- |
-| كنترول (الصفين الأول والثاني الإعدادي) | 1.4.92 | [Control-1.4.92.apk](https://github.com/ahmedserag818-cloud/control-app/releases/latest) |
-| أعمال سنة / النتائج | 1.31.9 | [Results-1.31.9.apk](https://github.com/ahmedserag818-cloud/serag-results-v2/releases/latest) |
-| نوت | 1.3.0 | [Note-1.3.0.apk](https://github.com/ahmedserag818-cloud/Note/releases/latest) |
-| شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Chatting/releases/latest) |
-| شطرنج | 1.0.4 | [Chess-1.0.4.apk](https://github.com/ahmedserag818-cloud/chess/releases/latest) |
-| x-o | 2.0 | [x-o-2.0.2.apk](https://github.com/ahmedserag818-cloud/x-o/releases/latest) |
-| Quick | 1.13 | [Quick-1.13-build19.apk](https://github.com/ahmedserag818-cloud/Quick/releases/latest) |
-| AI Maker | 49 (debug) | [aimaker-debug-v49.apk](https://github.com/ahmedserag818-cloud/AI-Maker/releases/latest) |
+| كنترول (الصفين الأول والثاني الإعدادي) | 1.4.92 | [Control-1.4.92.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/control-1.4.92/Control-1.4.92.apk) |
+| أعمال سنة / النتائج | 1.31.9 | [Results-1.31.9.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/results-1.31.9/Results-1.31.9.apk) |
+| نوت | 1.3.0 | [Note-1.3.0-ce398d46.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/note-v1.3.0/Note-1.3.0-ce398d46.apk) |
+| شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chatting-1.5.19/chatting-1.5.19-build39.apk) |
+| شطرنج | 1.0.4 | [Chess-1.0.4.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chess-v1.0.4/Chess-1.0.4.apk) |
+| x-o | 2.0 | [x-o-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/xo-2.0/x-o-2.0.apk) |
+| Quick | 1.13 | [Quick-1.13-build19.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/quick-v1.13/Quick-1.13-build19.apk) |
+| AI Maker | 49 (debug) | [aimaker-debug-v49-f1c3a91f.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/aimaker-v49/aimaker-debug-v49-f1c3a91f.apk) |
 | SuperCam | debug | [SuperCam-debug.apk](https://github.com/ahmedserag818-cloud/SuperCam/releases/latest) |
-| حرب يوسف وياسين | 2.0 | [youssef-war-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/latest) |
+| حرب يوسف وياسين | 2.0 | [youssef-war-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/youssef-war-2.0/youssef-war-2.0.apk) |
+| الساقية — إعدادي | 1.3.6 | [Sagia-1.3.6.apk](https://github.com/ahmedserag818-cloud/Apps/raw/main/Sagia-1.3.6.apk) |
+| الساقية — ابتدائي | 1.0.8 | [sagia-primary-1.0.8.apk](https://github.com/ahmedserag818-cloud/Apps/raw/main/sagia-primary-1.0.8.apk) |
 
 ## الكود والمفاتيح
 
