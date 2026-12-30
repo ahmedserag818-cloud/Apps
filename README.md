@@ -14,8 +14,8 @@
 | AI Maker | 49 (debug) | [aimaker-debug-v49-f1c3a91f.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/aimaker-v49/aimaker-debug-v49-f1c3a91f.apk) |
 | SuperCam | debug | [SuperCam-debug.apk](https://github.com/ahmedserag818-cloud/SuperCam/releases/latest) |
 | حرب يوسف وياسين | 2.0 | [youssef-war-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/youssef-war-2.0/youssef-war-2.0.apk) |
-| الساقية — إعدادي | 1.3.6 | [Sagia-1.3.6.apk](https://github.com/ahmedserag818-cloud/Apps/raw/main/Sagia-1.3.6.apk) |
-| الساقية — ابتدائي | 1.0.8 | [sagia-primary-1.0.8.apk](https://github.com/ahmedserag818-cloud/Apps/raw/main/sagia-primary-1.0.8.apk) |
+| الساقية — إعدادي | 1.3.48 | [Sagia-1.3.48-75a3d36c.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/sagia-1.3.48/Sagia-1.3.48-75a3d36c.apk) |
+| الساقية — ابتدائي | 1.0.48 | [sagia-primary-1.0.48-a37569b3-b6b5e640.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/sagia-primary-1.0.48/sagia-primary-1.0.48-a37569b3-b6b5e640.apk) |
 
 ## الكود والمفاتيح
 
