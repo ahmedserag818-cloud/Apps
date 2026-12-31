@@ -10,7 +10,8 @@
 | شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chatting-1.5.19/chatting-1.5.19-build39.apk) |
 | شطرنج | 1.0.4 | [Chess-1.0.4.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chess-v1.0.4/Chess-1.0.4.apk) |
 | x-o | 2.0 | [x-o-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/xo-2.0/x-o-2.0.apk) |
-| Quick | 1.23 | [Quick-1.23.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/quick-v1.23/Quick-1.23.apk) |
+| كروت الحصص | 1.45 | [kort-elhosas-1.45.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/kort-elhosas-1.45/kort-elhosas-1.45.apk) |
+| Quick | 1.26 | [Quick-1.26.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/quick-v1.26/Quick-1.26.apk) |
 | AI Maker | 49 (debug) | [aimaker-debug-v49-f1c3a91f.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/aimaker-v49/aimaker-debug-v49-f1c3a91f.apk) |
 | SuperCam | debug | [SuperCam-debug.apk](https://github.com/ahmedserag818-cloud/SuperCam/releases/latest) |
 | حرب يوسف وياسين | 2.0 | [youssef-war-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/youssef-war-2.0/youssef-war-2.0.apk) |
