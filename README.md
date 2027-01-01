@@ -32,5 +32,6 @@
 
 - `maktabati/catalogue.json` — كتالوج كتب تطبيق «مكتبتي» (85 كتابًا: العنوان، القسم، السعر، اللينك، رابط الملف، الغلاف).
 - `maktabati/covers/` — أغلفة الكتب.
+- `maktabati/stats.json` — مشاهدات ومبيعات كل كتاب لكل متجر ({"updated":"YYYY-MM-DD","books":[{"title":"...","stores":{"gumroad":{"views":0,"sales":0}}}]})؛ التطبيق يعرضها تحت السعر لو موجودة.
 - التطبيق بيقرأ الملف ده أول ما يفتح؛ لو `version` أحدث من اللي عنده بيطبق الكتب الجديدة تلقائيًا من غير APK جديد.
 - لتحديث الكتالوج: عدّل `books_seed.json` في ريبو مكتبتي وشغّل `python3 publish_catalogue.py --push`.
