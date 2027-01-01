@@ -1,6 +1,6 @@
 {
  "app": "maktabati",
- "version": 2,
+ "version": 3,
  "updated": "2027-01-02",
  "sections": [
   {
@@ -221,7 +221,31 @@
     }
    ],
    "cover": "covers/c007.jpg",
-   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c007.jpg"
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c007.jpg",
+   "kdp": {
+    "title": "كتاب التلوين التعليمي لرياض الأطفال",
+    "subtitle": "٢٦ رسمة للتلوين مع أرقام وجمع وحروف عربية (3-5 سنوات)",
+    "author": "أحمد محمد عبد الحي",
+    "description": "كتاب تلوين تعليمي لرياض الأطفال من 3 إلى 5 سنوات.\n٢٦ رسمة للتلوين، مع أرقام وجمع وحروف عربية، عشان الطفل يتعلم وهو بيلوّن.\n61 صفحة، جاهز للطباعة.",
+    "keywords": [
+     "تلوين للأطفال",
+     "رياض الأطفال",
+     "حروف عربية",
+     "أرقام وجمع",
+     "كتب تلوين عربية",
+     "تعليم مبكر",
+     "أنشطة أطفال"
+    ],
+    "categories": [
+     "Children's Books > Activities, Crafts & Games > Coloring Books",
+     "Education & Teaching > Schools & Teaching > Early Childhood Education"
+    ],
+    "price": "4.99",
+    "currency": "USD",
+    "royalty": "70",
+    "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c007.jpg",
+    "interiorUrl": "https://drive.google.com/uc?export=download&id=1iC2pM_bP-iSiCQNSJ37ijUXTQ8m7VNVi"
+   }
   },
   {
    "title": "3rd Grade Multiplication and Division Facts - 10 Math Worksheets with Answer Key",
@@ -627,7 +651,31 @@
     }
    ],
    "cover": "covers/c023.jpg",
-   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c023.jpg"
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c023.jpg",
+   "kdp": {
+    "title": "دقيقة لكل سؤال — القدرات الكمي",
+    "subtitle": "22 درسًا و6 اختبارات كاملة",
+    "author": "أحمد محمد عبد الحي",
+    "description": "دقيقة لكل سؤال — القدرات الكمي للثالث الثانوي.\n22 درسًا و6 اختبارات كاملة.\n99 صفحة، أسئلة وأفكار مرتبة تقدر تذاكرها في دقائق.",
+    "keywords": [
+     "قدرات كمي",
+     "الثالث الثانوي",
+     "اختبار القدرات",
+     "تدريب قدرات",
+     "أسئلة قدرات",
+     "رياضيات",
+     "دقيقة لكل سؤال"
+    ],
+    "categories": [
+     "Education & Teaching > Test Preparation",
+     "Science & Math > Mathematics > Study & Teaching"
+    ],
+    "price": "9.99",
+    "currency": "USD",
+    "royalty": "70",
+    "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c023.jpg",
+    "interiorUrl": "https://drive.google.com/uc?export=download&id=1TJNvK9OlOIw-1HdLvAMQiEQQJ37hAZZS"
+   }
   },
   {
    "title": "Measurement and Geometry That Stick",
