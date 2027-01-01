@@ -1,6 +1,6 @@
 {
  "app": "maktabati",
- "version": 1,
+ "version": 2,
  "updated": "2027-01-02",
  "sections": [
   {
@@ -211,6 +211,12 @@
      "section": "tes",
      "url": "https://www.tes.com/teaching-resource/kindergarten-colouring-workbook-61-printable-pages-ages-3-5-arabic-letters-and-numbers-13741376",
      "price": "6.99",
+     "currency": "USD"
+    },
+    {
+     "section": "amazon",
+     "url": "https://www.amazon.com/dp/B0HYPX8TNW",
+     "price": "4.99",
      "currency": "USD"
     }
    ],
@@ -611,6 +617,12 @@
      "section": "tes",
      "url": "https://www.tes.com/teaching-resource/-22-6-13737402",
      "price": "10.35",
+     "currency": "USD"
+    },
+    {
+     "section": "amazon",
+     "url": "https://www.amazon.com/dp/B0HWYV6JB7",
+     "price": "9.99",
      "currency": "USD"
     }
    ],
@@ -2049,44 +2061,6 @@
    ],
    "cover": "covers/c082.jpg",
    "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c082.jpg"
-  },
-  {
-   "title": "كتاب التلوين التعليمي لرياض الأطفال: ٢٦ رسمة للتلوين مع أرقام وجمع وحروف عربية (Arabic Edition)",
-   "stage": "رياض الأطفال",
-   "subject": "تلوين وحروف",
-   "pages": "62",
-   "status": "منشور",
-   "notes": "المؤلف: احمد محمد عبد الحي",
-   "pdfUrl": "https://drive.google.com/uc?export=download&id=1-qSoTh2cPW61NfJWvERXsUlo2JXoJzHF",
-   "links": [
-    {
-     "section": "amazon",
-     "url": "https://www.amazon.com/dp/B0HYPX8TNW",
-     "price": "4.99",
-     "currency": "USD"
-    }
-   ],
-   "cover": "covers/c083.jpg",
-   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c083.jpg"
-  },
-  {
-   "title": "دقيقة لكل سؤال",
-   "stage": "الثالث الثانوي",
-   "subject": "قدرات كمي",
-   "pages": "99",
-   "status": "منشور",
-   "notes": "",
-   "pdfUrl": "https://drive.google.com/uc?export=download&id=1TJNvK9OlOIw-1HdLvAMQiEQQJ37hAZZS",
-   "links": [
-    {
-     "section": "amazon",
-     "url": "https://www.amazon.com/dp/B0HWYV6JB7",
-     "price": "9.99",
-     "currency": "USD"
-    }
-   ],
-   "cover": "covers/c084.jpg",
-   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c084.jpg"
   }
  ]
 }
