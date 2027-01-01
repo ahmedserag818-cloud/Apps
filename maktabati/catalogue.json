@@ -1,0 +1,2092 @@
+{
+ "app": "maktabati",
+ "version": 1,
+ "updated": "2027-01-02",
+ "sections": [
+  {
+   "name": "جمرود",
+   "color": "#5E9C8F"
+  },
+  {
+   "name": "تيس",
+   "color": "#6E8CA8"
+  },
+  {
+   "name": "أمازون",
+   "color": "#B39A62"
+  }
+ ],
+ "books": [
+  {
+   "title": "4th Grade Math Workbook - 110 Worksheets in 11 Units, Full Answer Key, 147 Pages",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 147,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1abR2NHgmyTSSFH7zBFQl5vUGASFxx4-W",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/oyqag",
+     "price": "16.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-math-workbook-110-worksheets-in-11-units-full-answer-key-147-pages-13768984",
+     "price": "16.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c000.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c000.jpg"
+  },
+  {
+   "title": "3rd Grade Math Workbook - 110 Worksheets in 11 Units, Full Answer Key, 145 Pages",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 145,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1-5pTkjy4cWuyE6JB-q-8-SpMs_fcxFeE",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/wlvpem",
+     "price": "16.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/3rd-grade-math-workbook-110-worksheets-in-11-units-full-answer-key-145-pages-13768983",
+     "price": "16.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c001.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c001.jpg"
+  },
+  {
+   "title": "5th Grade Math Workbook - 110 Worksheets in 11 Units, Full Answer Key, 146 Pages",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 146,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1IFJetZcMqzTCQtL0OieZly3RzfhpjZ8Q",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/qwime",
+     "price": "16.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-math-workbook-110-worksheets-in-11-units-full-answer-key-146-pages-13768990",
+     "price": "16.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c002.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c002.jpg"
+  },
+  {
+   "title": "6th Grade Math Workbook - 110 Worksheets in 11 Units, Full Answer Key, 153 Pages",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 153,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=17A7yoh9A7NFNdO7PB1WJ0UHD-KJwVRC-",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ygygcp",
+     "price": "16.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-math-workbook-110-worksheets-in-11-units-full-answer-key-153-pages-13768995",
+     "price": "16.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c003.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c003.jpg"
+  },
+  {
+   "title": "Pharaonic Math Puzzles - Ancient Egyptian Riddles and Number Games",
+   "stage": "ألغاز",
+   "subject": "ألغاز رياضيات",
+   "pages": 180,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=16Ub-gwFpv7w9_vah7jbrmur6WJC4qd0-",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/txzgtm",
+     "price": "9.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/pharaonic-math-puzzles-ancient-egyptian-riddles-and-number-games-13769055",
+     "price": "9.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c004.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c004.jpg"
+  },
+  {
+   "title": "كشكول الحساب ٢ — المستوى الثاني",
+   "stage": "",
+   "subject": "رياضيات",
+   "pages": 85,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1KlR58X7HLyVSROEVGHHpZM0H-IBesu1i",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/cvvqwn",
+     "price": "12.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-13766271",
+     "price": "12.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c005.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c005.jpg"
+  },
+  {
+   "title": "كشكول الحساب — برنامج تأسيس الحساب للأطفال ٦–٨ سنين",
+   "stage": "",
+   "subject": "رياضيات",
+   "pages": 77,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=18UTwYKjpAPkCcz-HH9_TaPZJQ5--Jvsu",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/kashkoul-elhesab",
+     "price": "9.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-13766260",
+     "price": "9.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c006.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c006.jpg"
+  },
+  {
+   "title": "كتاب التلوين التعليمي لرياض الأطفال — 61 صفحة (3-5 سنوات)",
+   "stage": "رياض الأطفال",
+   "subject": "تلوين وحروف",
+   "pages": 61,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1iC2pM_bP-iSiCQNSJ37ijUXTQ8m7VNVi",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/colouring-workbook-kindergarten-arabic",
+     "price": "6.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kindergarten-colouring-workbook-61-printable-pages-ages-3-5-arabic-letters-and-numbers-13741376",
+     "price": "6.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c007.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c007.jpg"
+  },
+  {
+   "title": "3rd Grade Multiplication and Division Facts - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1pOyBwH9BhWZBA8jzhoz4_VC-4rGuZtzT",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade3-multiplication-and-division-facts",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/3rd-grade-multiplication-and-division-facts-10-math-worksheets-with-answer-key-13745924",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c008.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c008.jpg"
+  },
+  {
+   "title": "3rd Grade Multiplication: Equal Groups and Arrays - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1gI_zChSowSSZttDkb2pUljf3MZ22GDc3",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade3-multiplication-equal-groups-and-arrays",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/3rd-grade-multiplication-equal-groups-and-arrays-10-math-worksheets-with-answer-key-13745876",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c009.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c009.jpg"
+  },
+  {
+   "title": "3rd Grade Division: Sharing and Grouping - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1kpBZj32CDUeluI0182nNmmQqj06JxBSi",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade3-division-sharing-and-grouping",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/3rd-grade-division-sharing-and-grouping-10-math-worksheets-with-answer-key-13745913",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c010.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c010.jpg"
+  },
+  {
+   "title": "6th Grade Math Complete Bundle - 10 Practice Packs, 100 Worksheets with Answer Keys",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 160,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1otTYXNDOYh0AHSzKoTKOTaDXchmj1iiN",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-complete-bundle",
+     "price": "39.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-math-complete-bundle-10-practice-packs-100-worksheets-with-answer-keys-13743462",
+     "price": "39.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c011.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c011.jpg"
+  },
+  {
+   "title": "6th Grade Fractions and Whole-Number Division - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1KKza0eywKkb8Mc_T_XHlHp5JTLPpOoRh",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-fractions-and-whole-number-division",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-fractions-and-whole-number-division-10-math-worksheets-with-answer-key-13742464",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c012.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c012.jpg"
+  },
+  {
+   "title": "6th Grade Equations and Inequalities - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1i6O_nkIqXrXuN9DGD2ZqukibsTFV48TP",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-equations-and-inequalities",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-equations-and-inequalities-10-math-worksheets-with-answer-key-13743127",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c013.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c013.jpg"
+  },
+  {
+   "title": "6th Grade Area, Volume and Surface Area - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=11boFerOEPyoyzm0w6w554B0pDoBODZUP",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-area-volume-and-surface-area",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-area-volume-and-surface-area-10-math-worksheets-with-answer-key-13743129",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c014.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c014.jpg"
+  },
+  {
+   "title": "6th Grade Statistics and Data - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1qPxVSnPr9im7ZU6HmVzLWbPc16gGYQiI",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-statistics-and-data",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-statistics-and-data-10-math-worksheets-with-answer-key-13743133",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c015.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c015.jpg"
+  },
+  {
+   "title": "6th Grade Decimals, Factors and Multiples - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1DBAbK7xBwRAyaBUhbhIMOHxhUO9Vtb6M",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-decimals-factors-and-multiples",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-decimals-factors-and-multiples-10-math-worksheets-with-answer-key-13743092",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c016.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c016.jpg"
+  },
+  {
+   "title": "6th Grade Ratios, Rates and Ratio Tables - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1LSlnLgaF6YIfvXCioUwwOfwLb-uA_LKz",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-ratios-rates-and-ratio-tables",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-ratios-rates-and-ratio-tables-10-math-worksheets-with-answer-key-13743105",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c017.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c017.jpg"
+  },
+  {
+   "title": "6th Grade Negative Numbers and Absolute Value - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1lz4XaZy25SeYIuB6bJNKHqdx77OSwXIx",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-negative-numbers-and-absolute-value",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-negative-numbers-and-absolute-value-10-math-worksheets-with-answer-key-13743113",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c018.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c018.jpg"
+  },
+  {
+   "title": "6th Grade Percent, Money and Measurement - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=12wYUu0lk4wIrQUy_-Q-VsvaoFr9IMqrV",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-percent-money-and-measurement",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-percent-money-and-measurement-10-math-worksheets-with-answer-key-13743111",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c019.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c019.jpg"
+  },
+  {
+   "title": "6th Grade Coordinate Plane and Graphing - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1bWD4r8F4riT_2OpcQbObugq5CmvaTe0p",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-the-coordinate-plane",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-coordinate-plane-and-graphing-10-math-worksheets-with-answer-key-13743117",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c020.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c020.jpg"
+  },
+  {
+   "title": "6th Grade Expressions and Exponents - 10 Math Worksheets with Answer Key",
+   "stage": "الصف السادس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1JlMusEfb_ojLxU2JvT-bOZVW92MaSKvF",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/grade6-expressions-and-exponents",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/6th-grade-expressions-and-exponents-10-math-worksheets-with-answer-key-13743123",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c021.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c021.jpg"
+  },
+  {
+   "title": "Decimals and Percentages That Stick",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1FBe-r0zl6PKvyYTFXpjE_k8t8XOgH270",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ifzstn",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/decimals-and-percentages-that-stick-13738926",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c022.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c022.jpg"
+  },
+  {
+   "title": "دقيقة لكل سؤال — القدرات الكمي: 22 درسًا و6 اختبارات كاملة",
+   "stage": "الثالث الثانوي",
+   "subject": "قدرات كمي",
+   "pages": 99,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1TJNvK9OlOIw-1HdLvAMQiEQQJ37hAZZS",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/qudurat-quantitative",
+     "price": "10.35",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-22-6-13737402",
+     "price": "10.35",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c023.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c023.jpg"
+  },
+  {
+   "title": "Measurement and Geometry That Stick",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1Q3IOW2dpz2IeNgTqRsFcNNZ1-9Vou8O7",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/stfxe",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/measurement-and-geometry-that-stick-13736521",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c024.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c024.jpg"
+  },
+  {
+   "title": "Add and Subtract That Stick",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=18yofFZWR8zYxghDKTeugB13OhEkRPyTj",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/owywwv",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/add-and-subtract-that-stick-13737361",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c025.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c025.jpg"
+  },
+  {
+   "title": "Times Tables That Stick - The 6-Week Times Tables Course",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=12tEooMb5VaADKfpP6sHeEj6JeB69dtmh",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/times-tables-that-stick",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/times-tables-that-stick-the-6-week-times-tables-course-13737373",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c026.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c026.jpg"
+  },
+  {
+   "title": "Multiply and Divide That Stick",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1NfbH80kFcaZz4iXLI2uHLOvhzS0RaDP_",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/crslct",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/multiply-and-divide-that-stick-13736551",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c027.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c027.jpg"
+  },
+  {
+   "title": "أوراق عمل الرياضيات — الصف الثالث الابتدائي",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 45,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1xrvMj8FbzJ_xzSjtq018gIazJLTu0kLl",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/arabic-grade3-pack",
+     "price": "7.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-13735200",
+     "price": "7.99",
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "title": "أوراق عمل الرياضيات — الصف الرابع الابتدائي",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 45,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ZjOM1dAl6Ak2T_xwS3EAIxUTOQQnq577",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/arabic-grade4-pack",
+     "price": "7.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-13735214",
+     "price": "7.99",
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "title": "Kashkoul El Hesab - Level 1",
+   "stage": "",
+   "subject": "رياضيات",
+   "pages": 77,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1f0t3wn_LOaX7j0GGHwzluGvWtZ46xGxV",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/kashkoul-elhesab-level-1",
+     "price": "9.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kashkoul-el-hesab-level-1-13735217",
+     "price": "9.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c030.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c030.jpg"
+  },
+  {
+   "title": "Fractions That Stick",
+   "stage": "كورسات",
+   "subject": "كورسات رياضيات",
+   "pages": 88,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1o81aBiFoI5b57L9DlOpnbSBsFKnQ0FQQ",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/nmjpri",
+     "price": "19.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/fractions-that-stick-13735147",
+     "price": "19.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c031.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c031.jpg"
+  },
+  {
+   "title": "Kashkoul El Hesab 2 - Level 2",
+   "stage": "",
+   "subject": "رياضيات",
+   "pages": 85,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1rUZSNZZNZ_Ap8FAs2aTcAUkw0qrGo9mu",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/kashkoul-elhesab-level-2",
+     "price": "12.99",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kashkoul-el-hesab-2-level-2-13735375",
+     "price": "12.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c032.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c032.jpg"
+  },
+  {
+   "title": "4th Grade Equivalent Fractions and Comparing Fractions - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=11kT5tnWv2kH-AiqzHrRKEIjFsYHG00SC",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/yualwz",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-equivalent-fractions-and-comparing-fractions-10-math-worksheets-with-answer-key-13730998",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c033.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c033.jpg"
+  },
+  {
+   "title": "4th Grade Adding and Subtracting Fractions and Mixed Numbers - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1R7hIax5KKVTLedMjGKA3xU79er1OFUUj",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/xubby",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-adding-and-subtracting-fractions-and-mixed-numbers-10-math-worksheets-with-answer-key-13731000",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c034.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c034.jpg"
+  },
+  {
+   "title": "4th Grade Multiplying Fractions by Whole Numbers and Decimals - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1PUtVQkgxLhTWPr1srWSkDt8oGh9X56FV",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/dtxbqs",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-multiplying-fractions-by-whole-numbers-and-decimals-10-math-worksheets-with-answer-key-13731003",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c035.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c035.jpg"
+  },
+  {
+   "title": "4th Grade Line Plots, Angles and Classifying Shapes - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=16D5nwxMngM1UrUo-zOBWGyqM1pdHENza",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/prkxzi",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-line-plots-angles-and-classifying-shapes-10-math-worksheets-with-answer-key-13731014",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c036.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c036.jpg"
+  },
+  {
+   "title": "4th Grade Math Complete Pack - 100 Worksheets in 10 Packs with Full Answer Keys",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 151,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=18W4oI-pkKs4wIU0p7j2VJ4UzVpXo18cK",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/jegts",
+     "price": "39.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-math-complete-pack-100-worksheets-in-10-packs-with-full-answer-keys-13731028",
+     "price": "39.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c037.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c037.jpg"
+  },
+  {
+   "title": "4th Grade Measurement Conversions, Area and Perimeter - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1BN-YaSfS_QAUXegysO_iPaOrb9uIA67u",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/prnds",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-measurement-conversions-area-and-perimeter-10-math-worksheets-with-answer-key-13731009",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c038.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c038.jpg"
+  },
+  {
+   "title": "Place Value, Powers of Ten and Rounding Decimals - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=16_vPKfM4LTNzlQGQGYlYwu1g1woajR8B",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/cblduk",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-place-value-powers-of-ten-and-rounding-decimals-10-math-worksheets-with-answer-key-13730486",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c039.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c039.jpg"
+  },
+  {
+   "title": "Adding and Subtracting Fractions with Unlike Denominators - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1hNHXqd6QUA-FEkIPNTk4E3E0nfpqtDW2",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/jdtlpt",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-add-and-subtract-fractions-with-unlike-denominators-10-math-worksheets-with-answer-key-13730497",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c040.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c040.jpg"
+  },
+  {
+   "title": "Fractions as Division and Dividing with Unit Fractions - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1K2b8aa_EP6o6JEYuqWBMSxkdnekv1mGm",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/dbuejw",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-fractions-as-division-and-unit-fraction-division-10-math-worksheets-with-answer-key-13730502",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c041.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c041.jpg"
+  },
+  {
+   "title": "Multiplying Fractions and Mixed Numbers - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1uXEIxQ9mnFblfAoB6w7AoSidEB6InbJh",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/oxzab",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-multiplying-fractions-and-mixed-numbers-10-math-worksheets-with-answer-key-13730499",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c042.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c042.jpg"
+  },
+  {
+   "title": "Numerical Expressions and Number Patterns - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ztCed0chAZCV8f9HL1eJK4EgJo3BDYV-",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/uujcye",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-numerical-expressions-and-number-patterns-10-math-worksheets-with-answer-key-13730505",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c043.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c043.jpg"
+  },
+  {
+   "title": "Volume of Rectangular Prisms - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1vM9mlt3FAN3aYDRpsUqVyuWmXMW4ZPj-",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/nthrwr",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-volume-of-rectangular-prisms-10-math-worksheets-with-answer-key-13730510",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c044.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c044.jpg"
+  },
+  {
+   "title": "Coordinate Plane and Classifying Shapes - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1tJPeyOldVoXnrw7vKuQ855k0yrUVUAWu",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/yivtil",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-coordinate-plane-and-classifying-shapes-10-math-worksheets-with-answer-key-13730513",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c045.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c045.jpg"
+  },
+  {
+   "title": "5th Grade Math Test Prep - 100 Questions with Full Answer Key",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 16,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1GH021Gl95J2ursk3J8pIefFwgNXVHhla",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/xlrgkd",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-math-test-prep-100-questions-with-full-answer-key-13730372",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c046.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c046.jpg"
+  },
+  {
+   "title": "Measurement Conversions and Fractional Data - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1fykWasNZkz5JKtFyzXCWq_uTadBfIGlY",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/snxnds",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-measurement-conversions-and-fractional-data-10-math-worksheets-with-answer-key-13730507",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c047.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c047.jpg"
+  },
+  {
+   "title": "4th Grade Factors, Multiples and Number Patterns - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=17yHoYbtBlMDR6omrMXRql7egxjRJ_UoQ",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/qyoxbf",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-factors-multiples-and-number-patterns-10-math-worksheets-with-answer-key-13730585",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c048.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c048.jpg"
+  },
+  {
+   "title": "4th Grade Multiplication Comparisons and Multi-Step Word Problems - 10 Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=17RwG8O2sKqJoPf1LgOrsSxTggcT4LS2q",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/zklvrd",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-multiplication-comparisons-and-multi-step-word-problems-10-worksheets-with-answer-key-13730582",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c049.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c049.jpg"
+  },
+  {
+   "title": "Multi-Digit Multiplication and Long Division - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1PLQNla7mP2yVWD6lehTjK00NIIJt0OpM",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/cygcsr",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-multi-digit-multiplication-and-long-division-10-math-worksheets-with-answer-key-13730489",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c050.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c050.jpg"
+  },
+  {
+   "title": "Decimal Operations - 5th Grade Worksheet Pack",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1mLK4ws8iOCWoHF2FLAuDkKc0HhXUNon2",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/moizsm",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-decimal-operations-add-subtract-multiply-divide-10-math-worksheets-with-answer-key-13730493",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c051.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c051.jpg"
+  },
+  {
+   "title": "4th Grade Multi-Digit Addition and Subtraction - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ieC36ye5KP_FAE5rie3cuxewdMpMbAZJ",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ggjct",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-multi-digit-addition-and-subtraction-10-math-worksheets-with-answer-key-13730700",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c052.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c052.jpg"
+  },
+  {
+   "title": "4th Grade Multi-Digit Multiplication and Long Division - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=13H2n3FE56L4xcvBGXtqY7V3Ns2h_YESx",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/vmgcx",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-multi-digit-multiplication-and-long-division-10-math-worksheets-with-answer-key-13730704",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c053.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c053.jpg"
+  },
+  {
+   "title": "5th Grade Math - The Complete Worksheet Pack (100 worksheets, 10 packs)",
+   "stage": "الصف الخامس الابتدائي",
+   "subject": "رياضيات",
+   "pages": 151,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1qnSluiwxAqekeyCdSDsVg2msjD7_bwRr",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/sstlawc",
+     "price": "39.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/5th-grade-math-100-worksheets-with-answer-keys-10-packs-13730517",
+     "price": "39.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c054.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c054.jpg"
+  },
+  {
+   "title": "4th Grade Place Value, Rounding and Comparing Whole Numbers - 10 Math Worksheets with Answer Key",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 15,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1bdD0oOAk-1-hEaaa2itNJZHjxWycLgfR",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/lfkqh",
+     "price": "6.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/4th-grade-place-value-rounding-and-comparing-whole-numbers-10-math-worksheets-with-answer-key-13730696",
+     "price": "6.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c055.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c055.jpg"
+  },
+  {
+   "title": "Counting in 2s, 5s and 10s - 1st & 2nd Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1HAHbEkcuoC60J0MglxnLQaT4Nr6KfR81",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/yimcd",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-and-2nd-grade-counting-in-2s-5s-and-10s-10-math-worksheets-with-answer-key-13730434",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c056.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c056.jpg"
+  },
+  {
+   "title": "Adding to 20 - 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1oE_cTgNVkXUWwnumE0tLmiGFkoCakaLX",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/kskfzb",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-grade-adding-to-20-10-math-worksheets-with-answer-key-13730404",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c057.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c057.jpg"
+  },
+  {
+   "title": "Place Value: Tens and Ones - 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1l5Er6ZpANZ3i_R8kioHcqfogIwPTH3Ju",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/cywvvf",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-grade-place-value-tens-and-ones-10-math-worksheets-with-answer-key-13730429",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c058.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c058.jpg"
+  },
+  {
+   "title": "Comparing and Ordering Numbers - 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ZXHQLw0GBDmLEoeN_5UJ6dzXHD3vKkcu",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/otdvlb",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-grade-comparing-and-ordering-numbers-10-math-worksheets-with-answer-key-13730438",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c059.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c059.jpg"
+  },
+  {
+   "title": "Number Bonds to 10 - Kindergarten & 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "رياض الأطفال",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1-lDppDPSXu3I_n1sCIo9CH-ubhcYn2TG",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/xgslvy",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kindergarten-and-1st-grade-number-bonds-to-10-10-math-worksheets-with-answer-key-13730422",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c060.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c060.jpg"
+  },
+  {
+   "title": "Subtraction within 20 - 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1e3X7xM4uJ2jFFWCcytfW2MY0rtxtlUjM",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/wxbhba",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-grade-subtraction-within-20-10-math-worksheets-with-answer-key-13730414",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c061.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c061.jpg"
+  },
+  {
+   "title": "Subtraction within 100 - 2nd Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1y5Rm5i-MhtSRkkjuCbieXraQ_QY_bJR4",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/nwehr",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/2nd-grade-subtraction-within-100-10-math-worksheets-with-answer-key-13730445",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c062.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c062.jpg"
+  },
+  {
+   "title": "2D and 3D Shapes - Kindergarten & 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "رياض الأطفال",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ABXqlzRMnn7IUnJSO3anOr3-rRJHlSfV",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/qrvddc",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kindergarten-and-1st-grade-2d-and-3d-shapes-10-math-worksheets-with-answer-key-13730451",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c063.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c063.jpg"
+  },
+  {
+   "title": "Addition within 100 - 2nd Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1yjI_nn1r9JjXMgS6-HTZ0dp4PxYsM1jI",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/vskpdm",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/2nd-grade-addition-within-100-10-math-worksheets-with-answer-key-13730441",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c064.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c064.jpg"
+  },
+  {
+   "title": "Telling Time: O'clock and Half Past - 1st Grade Worksheets, Letter (Common Core, 10 with Answers)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1ZxbtvFiu8U9k45FJHd_wMk8grLoxtsNf",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/nmkotg",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/1st-grade-telling-time-o-clock-and-half-past-10-math-worksheets-with-answer-key-13730460",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c065.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c065.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 2D and 3D Shapes Worksheets - 10 Printable Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=11-7MWe59Q7Qgn0vN3jSxDVPGxCg7Luzi",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/wvixbf",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/2d-and-3d-shapes-10-worksheets-with-answers-13730267",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c066.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c066.jpg"
+  },
+  {
+   "title": "Year 1 Number Bonds to 10 Worksheets - 10 Printable Activities with Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1k0RiP_IxMwbjFDQodTRQwSo4mvuPQSSj",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/mcwnvn",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/number-bonds-to-10-10-worksheets-with-answers-13730113",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c067.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c067.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Place Value Tens and Ones Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=12SGEVZuL3E9iABTOVPYZ2qhDQrjfpXKV",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ejzwkt",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/place-value-tens-and-ones-10-worksheets-with-answers-13730132",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c068.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c068.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Addition to 20 Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=10Wu7NjtW9V-Wb5AF0zbOtwluIGSZeILz",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/wxmdty",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/adding-to-20-10-worksheets-with-answers-13729963",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c069.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c069.jpg"
+  },
+  {
+   "title": "Year 2 Subtraction within 100 Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1iBOJDKvFaFcYoMwTjY3asIRFRGZGAbrA",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/nhwyqj",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/subtraction-within-100-10-worksheets-with-answers-13730240",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c070.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c070.jpg"
+  },
+  {
+   "title": "Year 2 Addition within 100 Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1t5UHKVHGK-kVneTbCXZE2gYs_cczf-nK",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/azaefr",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/addition-within-100-10-worksheets-with-answers-13730185",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c071.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c071.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Maths Complete Pack - 100 Worksheets with Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 141,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=10FNQ9TxlKmIPf2lkObc_D9lIcRxxNa33",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/oklno",
+     "price": "27.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/year-1-and-2-maths-the-complete-kashkoul-el-hesab-pack-100-worksheets-with-full-answer-keys-13730302",
+     "price": "27.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c072.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c072.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Telling the Time Worksheets - O'Clock and Half Past, 10 Activities (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1HTHG6Ln3S-uEPVyqLzbLY75do_URjcRX",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/yrrunz",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/time-o-clock-and-half-past-10-worksheets-with-answers-13730294",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c073.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c073.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Subtraction within 20 Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1N_WYhG7prM2vIcai37xjb-vhgiza6DNp",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/fecofo",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/subtraction-within-20-10-worksheets-with-answers-13729978",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c074.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c074.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Counting in 2s, 5s and 10s Worksheets - 10 Activities, Answers (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1sAPektkne4hK7WrCR7nnqAko0EgtyH7d",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ssopiy",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/counting-in-2s-5s-and-10s-10-worksheets-with-answers-13730153",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c075.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c075.jpg"
+  },
+  {
+   "title": "Year 1 & Year 2 Comparing and Ordering Numbers Worksheets - 10 Activities (White Rose)",
+   "stage": "الصف الأول والثاني",
+   "subject": "رياضيات",
+   "pages": 14,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=18ZwFTAdlvoJy9bfolI8--I5klu2scXwy",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/sfdfaf",
+     "price": "4.50",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/comparing-and-ordering-numbers-10-worksheets-with-answers-13730174",
+     "price": "4.50",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c076.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c076.jpg"
+  },
+  {
+   "title": "Kindergarten, 1st and 2nd Grade Math Complete Pack - Letter (Common Core, 100 Worksheets with Answer",
+   "stage": "رياض الأطفال",
+   "subject": "رياضيات",
+   "pages": 141,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1JAmg-mNrVNQORgPqqkxC8HDysLqVvUbi",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/ckhxc",
+     "price": "27.00",
+     "currency": "USD"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/kindergarten-1st-and-2nd-grade-math-100-worksheets-with-answer-keys-13730468",
+     "price": "27.00",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c077.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c077.jpg"
+  },
+  {
+   "title": "نموذج مجاني — من الملف إلى القرار: الرقم الذي كذب",
+   "stage": "",
+   "subject": "رياضيات",
+   "pages": "",
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1iNTnsCGnC1uDFIaHM57U8CmuKrcg25rC",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/excel-analysis-sample",
+     "price": "مجاني",
+     "currency": "SAR"
+    }
+   ]
+  },
+  {
+   "title": "من الملف إلى القرار — تحليل نتائج الاختبارات في Excel (دورة + ملف عمل جاهز)",
+   "stage": "تحليل نتائج",
+   "subject": "Excel",
+   "pages": "",
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1XH1B32EmdKLhQafCJviO5qL0DJWYAJiZ",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/excel-analysis-course",
+     "price": "149.00",
+     "currency": "SAR"
+    }
+   ]
+  },
+  {
+   "title": "نموذج مجاني — أوراق عمل الرياضيات، الصف الثالث الابتدائي",
+   "stage": "الصف الثالث الابتدائي",
+   "subject": "رياضيات",
+   "pages": 1,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1LBZtfjHYwoy1EQDMPZmY3lYUPzKsRhHP",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/arabic-grade3-sample",
+     "price": "مجاني",
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "title": "نموذج مجاني — أوراق عمل الرياضيات، الصف الرابع الابتدائي",
+   "stage": "الصف الرابع الابتدائي",
+   "subject": "رياضيات",
+   "pages": 1,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1yEZCOkEfSQ16lnyzSGqOqgUvukKa7xN6",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/arabic-grade4-sample",
+     "price": "مجاني",
+     "currency": "USD"
+    }
+   ]
+  },
+  {
+   "title": "دقيقة لكل سؤال — القدرات الكمي (عينة مجانية، 10 صفحات)",
+   "stage": "الثالث الثانوي",
+   "subject": "قدرات كمي",
+   "pages": 10,
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=18d3drMn9pSjl-IUFFZEhSQzwtZS-lErW",
+   "links": [
+    {
+     "section": "gumroad",
+     "url": "https://seragster13.gumroad.com/l/qudurat-sample",
+     "price": "مجاني",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c082.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c082.jpg"
+  },
+  {
+   "title": "كتاب التلوين التعليمي لرياض الأطفال: ٢٦ رسمة للتلوين مع أرقام وجمع وحروف عربية (Arabic Edition)",
+   "stage": "رياض الأطفال",
+   "subject": "تلوين وحروف",
+   "pages": "62",
+   "status": "منشور",
+   "notes": "المؤلف: احمد محمد عبد الحي",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1-qSoTh2cPW61NfJWvERXsUlo2JXoJzHF",
+   "links": [
+    {
+     "section": "amazon",
+     "url": "https://www.amazon.com/dp/B0HYPX8TNW",
+     "price": "4.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c083.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c083.jpg"
+  },
+  {
+   "title": "دقيقة لكل سؤال",
+   "stage": "الثالث الثانوي",
+   "subject": "قدرات كمي",
+   "pages": "99",
+   "status": "منشور",
+   "notes": "",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1TJNvK9OlOIw-1HdLvAMQiEQQJ37hAZZS",
+   "links": [
+    {
+     "section": "amazon",
+     "url": "https://www.amazon.com/dp/B0HWYV6JB7",
+     "price": "9.99",
+     "currency": "USD"
+    }
+   ],
+   "cover": "covers/c084.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c084.jpg"
+  }
+ ]
+}
