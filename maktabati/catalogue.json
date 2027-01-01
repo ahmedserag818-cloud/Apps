@@ -1,6 +1,6 @@
 {
  "app": "maktabati",
- "version": 3,
+ "version": 4,
  "updated": "2027-01-02",
  "sections": [
   {
@@ -798,7 +798,9 @@
      "price": "7.99",
      "currency": "USD"
     }
-   ]
+   ],
+   "cover": "covers/c085.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c085.jpg"
   },
   {
    "title": "أوراق عمل الرياضيات — الصف الرابع الابتدائي",
@@ -821,7 +823,9 @@
      "price": "7.99",
      "currency": "USD"
     }
-   ]
+   ],
+   "cover": "covers/c086.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c086.jpg"
   },
   {
    "title": "Kashkoul El Hesab - Level 1",
@@ -2038,7 +2042,9 @@
      "price": "مجاني",
      "currency": "SAR"
     }
-   ]
+   ],
+   "cover": "covers/c087.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c087.jpg"
   },
   {
    "title": "من الملف إلى القرار — تحليل نتائج الاختبارات في Excel (دورة + ملف عمل جاهز)",
@@ -2055,7 +2061,9 @@
      "price": "149.00",
      "currency": "SAR"
     }
-   ]
+   ],
+   "cover": "covers/c088.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c088.jpg"
   },
   {
    "title": "نموذج مجاني — أوراق عمل الرياضيات، الصف الثالث الابتدائي",
@@ -2072,7 +2080,9 @@
      "price": "مجاني",
      "currency": "USD"
     }
-   ]
+   ],
+   "cover": "covers/c089.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c089.jpg"
   },
   {
    "title": "نموذج مجاني — أوراق عمل الرياضيات، الصف الرابع الابتدائي",
@@ -2089,7 +2099,9 @@
      "price": "مجاني",
      "currency": "USD"
     }
-   ]
+   ],
+   "cover": "covers/c090.jpg",
+   "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c090.jpg"
   },
   {
    "title": "دقيقة لكل سؤال — القدرات الكمي (عينة مجانية، 10 صفحات)",
