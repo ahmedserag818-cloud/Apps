@@ -1,6 +1,6 @@
 {
  "app": "maktabati",
- "version": 4,
+ "version": 5,
  "updated": "2027-01-02",
  "sections": [
   {
@@ -2060,6 +2060,12 @@
      "url": "https://seragster13.gumroad.com/l/excel-analysis-course",
      "price": "149.00",
      "currency": "SAR"
+    },
+    {
+     "section": "tes",
+     "url": "https://www.tes.com/teaching-resource/-excel-13771334",
+     "price": "39.68",
+     "currency": "USD"
     }
    ],
    "cover": "covers/c088.jpg",
