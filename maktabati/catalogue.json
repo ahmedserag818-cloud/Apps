@@ -1,6 +1,6 @@
 {
  "app": "maktabati",
- "version": 7,
+ "version": 8,
  "updated": "2027-01-02",
  "sections": [
   {
@@ -1362,7 +1362,7 @@
    "pages": 88,
    "status": "منشور",
    "notes": "",
-   "pdfUrl": "https://drive.google.com/uc?export=download&id=12tEooMb5VaADKfpP6sHeEj6JeB69dtmh",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1XOnfPtmv_khB9-d9JY68FKMVcX0BRanQ",
    "links": [
     {
      "section": "gumroad",
@@ -1402,7 +1402,7 @@
     "price": "9.99",
     "currency": "USD",
     "royalty": "70",
-    "interiorUrl": "https://drive.google.com/uc?export=download&id=12tEooMb5VaADKfpP6sHeEj6JeB69dtmh",
+    "interiorUrl": "https://drive.google.com/uc?export=download&id=1XOnfPtmv_khB9-d9JY68FKMVcX0BRanQ",
     "coverUrl": "https://raw.githubusercontent.com/ahmedserag818-cloud/Apps/main/maktabati/covers/c026.jpg"
    }
   },
@@ -4033,7 +4033,7 @@
    "pages": "",
    "status": "منشور",
    "notes": "",
-   "pdfUrl": "https://drive.google.com/uc?export=download&id=1XH1B32EmdKLhQafCJviO5qL0DJWYAJiZ",
+   "pdfUrl": "https://drive.google.com/uc?export=download&id=1E_dH-8ZUhxqctK5GLxGArZhrjMLsDdOR",
    "links": [
     {
      "section": "gumroad",
