@@ -13,7 +13,7 @@
 | شاتنج | 1.5.19 | [chatting-1.5.19-build39.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chatting-1.5.19/chatting-1.5.19-build39.apk) |
 | شطرنج | 1.0.4 | [Chess-1.0.4.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/chess-v1.0.4/Chess-1.0.4.apk) |
 | x-o | 2.0 | [x-o-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/xo-2.0/x-o-2.0.apk) |
-| كروت الحصص | 1.72 | [lessoncards-1.72-53e6f7ad.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/lessoncards-1.72/lessoncards-1.72-53e6f7ad.apk) |
+| كروت الحصص | 1.73 | [lessoncards-1.73-5072362a.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/lessoncards-1.73/lessoncards-1.73-5072362a.apk) |
 | حصص زيادة | 1.0.14 | [hosas-zaeda-1.0.14.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/hosas-zaeda-1.0.14/hosas-zaeda-1.0.14.apk) |
 | Quick | 1.26 | [Quick.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/quick-v1.26/Quick.apk) |
 | AI Maker | 3.9.21 | [AI-Maker-3.9.21.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/aimaker-3.9.21/AI-Maker-3.9.21.apk) |
