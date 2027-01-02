@@ -19,8 +19,8 @@
 | AI Maker | 3.9.21 | [AI-Maker-3.9.21.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/aimaker-3.9.21/AI-Maker-3.9.21.apk) |
 | SuperCam | لا يوجد APK عام حتى الآن | لا يوجد إصدار عام |
 | حرب يوسف وياسين | 2.0 | [youssef-war-2.0.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/youssef-war-2.0/youssef-war-2.0.apk) |
-| الساقية — إعدادي | 1.3.48 | [Sagia-1.3.48-75a3d36c.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/sagia-1.3.48/Sagia-1.3.48-75a3d36c.apk) |
-| الساقية — ابتدائي | 1.0.48 | [sagia-primary-1.0.48-a37569b3-b6b5e640.apk](https://github.com/ahmedserag818-cloud/Apps/releases/download/sagia-primary-1.0.48/sagia-primary-1.0.48-a37569b3-b6b5e640.apk) |
+| الساقية — إعدادي | 1.3.50 | [sagia-edadi.apk](https://github.com/ahmedserag818-cloud/sagia-edadi/releases/latest/download/sagia-edadi.apk) |
+| الساقية — ابتدائي | 1.0.50 | [sagia-ebtedai.apk](https://github.com/ahmedserag818-cloud/sagia-ebtedai/releases/latest/download/sagia-ebtedai.apk) |
 
 ## الكود والمفاتيح
 
